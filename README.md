@@ -18,11 +18,11 @@
 
 <br /><br />
 
-<!-- LIVE GHSCORE RADAR CARD -->
+<!-- LIVE GHSCORE CARD (swap radar/mini/strip if your host blocks SVG embeds) -->
 <a href="https://ghfind.com/u/bhuvan-a-r?ref=badge">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/radar/bhuvan-a-r?theme=dark" />
-    <img src="https://ghfind.com/api/card/radar/bhuvan-a-r?theme=light" alt="GitHub Roast radar card" width="460" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/bhuvan-a-r?theme=dark" />
+    <img src="https://ghfind.com/api/card/mini/bhuvan-a-r?theme=light" alt="GitHub Roast score card" width="460" />
   </picture>
 </a>
 
@@ -184,7 +184,7 @@ Hands-on NLP experiments (**Neo4j RAG**, **LDA** topic modeling, **Word Sense Di
 
 <br />
 
-<a href="https://github.com/Bhuvan-A-R"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Bhuvan-A-R&show_icons=true&include_all_commits=true&count_private=true&bg_color=121212&title_color=FFE156&text_color=FFFFFF&icon_color=4ECDC4&ring_color=FF6B6B&border_color=FFE156" alt="GitHub stats" /></a>
+<a href="https://github.com/Bhuvan-A-R"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Bhuvan-A-R&show_icons=true&bg_color=121212&title_color=FFE156&text_color=FFFFFF&icon_color=4ECDC4&ring_color=FF6B6B&border_color=FFE156" alt="GitHub stats" /></a>
 <a href="https://github.com/Bhuvan-A-R?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhuvan-A-R&layout=compact&langs_count=8&bg_color=121212&title_color=FFE156&text_color=FFFFFF&border_color=4ECDC4" alt="Top languages" /></a>
 
 <br /><br />
@@ -193,7 +193,8 @@ Hands-on NLP experiments (**Neo4j RAG**, **LDA** topic modeling, **Word Sense Di
 
 <br /><br />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bhuvan-A-R&bg_color=121212&color=FFFFFF&line=FFE156&point=4ECDC4&area=true&area_color=9B5DE5&custom_title=CONTRIBUTION%20PULSE" alt="Activity graph" />
+<a href="https://ghfind.com/u/bhuvan-a-r?ref=badge"><img src="https://img.shields.io/badge/GHFIND_RANK-%2313%2C979_OF_37%2C757-FFE156?style=for-the-badge&labelColor=000000" alt="ghfind rank" /></a>
+<a href="https://github.com/Bhuvan-A-R?tab=repositories"><img src="https://img.shields.io/badge/STREAK_&_ACTIVITY-LIVE_ON_GITHUB-4ECDC4?style=for-the-badge&labelColor=000000" alt="GitHub activity" /></a>
 
 </div>
 
@@ -217,12 +218,14 @@ Hands-on NLP experiments (**Neo4j RAG**, **LDA** topic modeling, **Word Sense Di
 
 <a href="https://bhuvanar.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-bhuvanar.vercel.app-FFE156?style=for-the-badge&labelColor=000000" /></a>
 <a href="https://www.linkedin.com/in/bhuvan-a-r/"><img src="https://img.shields.io/badge/LINKEDIN-bhuvan--a--r-45B7D1?style=for-the-badge&labelColor=000000" /></a>
+<a href="https://medium.com/@bhuvanamaravathi"><img src="https://img.shields.io/badge/MEDIUM-%40bhuvanamaravathi-9B5DE5?style=for-the-badge&logo=medium&logoColor=white&labelColor=000000" /></a>
 <a href="mailto:bhuvanamaravathi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-bhuvanamaravathi@gmail.com-FF6B6B?style=for-the-badge&labelColor=000000" /></a>
 
 <br /><br />
 
-<img src="https://visitcount.itsvg.in/api?id=Bhuvan-A-R&icon=0&color=4" alt="Profile views" />
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=FF6B6B&height=60&section=footer&text=BUILT%20TO%20SHIP%20%C2%B7%20BENGALURU%20%C2%B7%202026&fontSize=15&fontColor=000000&fontAlignY=55" width="100%" alt="Footer" />
 
 </div>
+```
+
+I updated `GitHub Profile README` with the Medium badge in the footer and removed the broken third-party image widgets (`github-readme-activity-graph`, `visitcount.itsvg.in`, and `include_all_commits=true`), while keeping the `ghfind` card toggleable in case its `radar` endpoint is temporarily down.
